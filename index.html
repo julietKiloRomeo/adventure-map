@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Adventure Map</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      html, body, #root { height: 100%; }
+      body { margin: 0; }
+      /* Pulsating green glow for search matches */
+      @keyframes pulse-green {
+        0%   { opacity: 0.35; }
+        50%  { opacity: 1; }
+        100% { opacity: 0.35; }
+      }
+      .pulse-green {
+        animation: pulse-green 2.6s ease-in-out infinite;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-900 text-slate-100">
+    <div id="root"></div>
+    <script type="module" src="/frontend/main.tsx"></script>
+  </body>
+  </html>
